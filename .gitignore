@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-wheel-metadata/
+
+# MATLAB / Simulink / Octave
+*.asv
+*.m~
+*.autosave
+*.mex*
+*.slxc
+*.prj
+slprj/
+matlab/results/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
