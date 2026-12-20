@@ -28,7 +28,7 @@ Generated directly at $h = 6{,}000\text{ m}$, $V = 200\text{ m/s}$ ($M = 0.632$)
 
 **Python Suite:**
 ```bash
-git clone https://github.com/m-sai-deekshit/F35A-Flight-Dynamics.git
+git clone https://github.com/deekshu674-creator/F35A-Flight-Dynamics.git
 cd F35A-Flight-Dynamics
 pip install -e ".[dev]"
 pytest -v
@@ -59,7 +59,7 @@ run_all_tests
 If you use this software in academic research, engineering analysis, publications or derivative computational studies, please acknowledge the original software and cite the appropriate version.
 
 - **APA Citation:**  
-  Deekshit, M. S. (2026). *F35A-Flight-Dynamics: Open-Literature Stability Derivatives, Polhamus Vortex Lift, 6-DOF State-Space Eigenmodes, and Digital FBW Control* (Version 1.0.0) [Computer software]. GitHub. https://github.com/m-sai-deekshit/F35A-Flight-Dynamics (ORCID: https://orcid.org/0009-0009-6354-6872)
+  Deekshit, M. S. (2026). *F35A-Flight-Dynamics: Open-Literature Stability Derivatives, Polhamus Vortex Lift, 6-DOF State-Space Eigenmodes, and Digital FBW Control* (Version 1.0.0) [Computer software]. GitHub. https://github.com/deekshu674-creator/F35A-Flight-Dynamics (ORCID: https://orcid.org/0009-0009-6354-6872)
 
 - **BibTeX:**
 ```bibtex
@@ -68,7 +68,7 @@ If you use this software in academic research, engineering analysis, publication
   title   = {{F35A-Flight-Dynamics}: Open-Literature Stability Derivatives, {Polhamus} Vortex Lift, 6-{DOF} State-Space Eigenmodes, and Digital {FBW} Control},
   year    = {2026},
   version = {1.0.0},
-  url     = {https://github.com/m-sai-deekshit/F35A-Flight-Dynamics},
+  url     = {https://github.com/deekshu674-creator/F35A-Flight-Dynamics},
   orcid   = {https://orcid.org/0009-0009-6354-6872},
   license = {MIT}
 }
