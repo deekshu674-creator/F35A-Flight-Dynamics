@@ -1,0 +1,23 @@
+{
+  "flight_condition": {
+    "alt_m": 6000.0,
+    "V_ms": 200.0,
+    "Mach": 0.6320545839613906
+  },
+  "f35a": {
+    "open_loop_pitch_pole": 0.8155057438649959,
+    "t_double_s": 0.8499599000674769,
+    "closed_loop_wn_sp": 4.750780520386656,
+    "closed_loop_zeta_sp": 0.7947758790415053,
+    "CAP": 2.4973905325394337,
+    "open_loop_zeta_dr": 0.002368069987003017,
+    "closed_loop_zeta_dr": 0.5203822636986298,
+    "peak_pullup_nz_g": 3.0755507287969657
+  },
+  "f22a": {
+    "open_loop_pitch_pole": 1.1102475195715085,
+    "closed_loop_wn_sp": 4.975648119322623,
+    "closed_loop_zeta_sp": 0.7993044158526902,
+    "CAP": 2.2224627764548255
+  }
+}
