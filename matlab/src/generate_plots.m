@@ -16,7 +16,14 @@ function generate_plots(ac, ref, long, lat, comp, unc)
     if nargin < 5 || isempty(comp), comp = comparative_analysis_f22(ac, ref); end
     if nargin < 6 || isempty(unc), unc = uncertainty_analysis(ac, ref); end
 
-    fig_base = fullfile(fileparts(mfilename('fullpath')), '..', 'figures');
+    fig_base = fullfile(fileparts(mfilename('fullpath')), '..', 'results', 'figures');
+    subdirs = {'longitudinal', 'lateral_directional', 'comparative'};
+    for k = 1:numel(subdirs)
+        d_path = fullfile(fig_base, subdirs{k});
+        if ~exist(d_path, 'dir')
+            mkdir(d_path);
+        end
+    end
 
     % Set publication plotting defaults
     set(0, 'DefaultAxesFontSize', 11);

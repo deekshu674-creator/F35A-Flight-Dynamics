@@ -8,6 +8,7 @@
 % =========================================================================
 
 clear; clc; close all;
+addpath(fileparts(mfilename('fullpath')));
 
 fprintf('=========================================================================\n');
 fprintf('  F-35A LIGHTNING II AERODYNAMIC STABILITY & CONTROL RESEARCH PROJECT\n');
@@ -79,14 +80,14 @@ fprintf('   F-35A Wet Thrust-to-Weight:        %.3f\n', comp.f35a.TW_wet);
 fprintf('   F-22A Wet Thrust-to-Weight:        %.3f (+23.1%% vs F-35A)\n', comp.f22a.TW_wet);
 
 %% 9. Generate Publication Tables and Result Files
-fprintf('\n[STAGE 9] Generating summary CSV tables in ../tables/...\n');
+fprintf('\n[STAGE 9] Generating summary CSV tables in matlab/results/tables/...\n');
 generate_results_tables(ac, ref, long, lat, comp);
 
 %% 10. Generate High-Resolution Publication Plots
-fprintf('\n[STAGE 10] Generating publication-quality figures in ../figures/...\n');
+fprintf('\n[STAGE 10] Generating publication-quality figures in matlab/results/figures/...\n');
 generate_plots(ac, ref, long, lat, comp, unc);
 
 fprintf('\n=========================================================================\n');
 fprintf('  COMPUTATIONAL PIPELINE COMPLETED SUCCESSFULLY.\n');
-fprintf('  All outputs, tables, and figures verified and ready for LaTeX paper.\n');
+fprintf('  All outputs, tables, and figures verified.\n');
 fprintf('=========================================================================\n');

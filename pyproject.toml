@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "f35a-dynamics"
+version = "1.0.0"
+description = "Nonlinear vortex aerodynamics, transonic neutral-point migration, 6-DOF linearized modal dynamics, and LQR/EHA Fly-By-Wire flight control analysis for 5th-generation relaxed-static-stability fighters (F-35A vs. F-22A)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "M Sai Deekshit", email = "deekshu674@gmail.com"},
+]
+keywords = [
+    "flight-dynamics",
+    "aerodynamics",
+    "fly-by-wire",
+    "relaxed-static-stability",
+    "polhamus-vortex-lift",
+    "mil-std-1797a",
+    "lqr-control",
+    "f-35a",
+    "f-22a",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "matplotlib>=3.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "ruff>=0.4.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/m-sai-deekshit/F35A-Flight-Dynamics"
+Repository = "https://github.com/m-sai-deekshit/F35A-Flight-Dynamics"
+Issues = "https://github.com/m-sai-deekshit/F35A-Flight-Dynamics/issues"
+
+[project.scripts]
+f35a-dynamics = "f35a_dynamics.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"

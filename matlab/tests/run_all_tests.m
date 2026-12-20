@@ -6,7 +6,9 @@ function run_all_tests()
     fprintf('  RUNNING AUTOMATED TEST SUITE: F-35A STABILITY & CONTROL PROJECT\n');
     fprintf('=========================================================================\n\n');
 
-    addpath(fullfile(fileparts(mfilename('fullpath')), '..', 'src'));
+    tests_dir = fileparts(mfilename('fullpath'));
+    addpath(tests_dir);
+    addpath(fullfile(tests_dir, '..', 'src'));
 
     n_passed = 0;
     n_total = 4;
@@ -42,4 +44,5 @@ function run_all_tests()
     fprintf('\n=========================================================================\n');
     fprintf('  TEST SUMMARY: %d / %d test suites PASSED successfully.\n', n_passed, n_total);
     fprintf('=========================================================================\n');
+    assert(n_passed == n_total, sprintf('MATLAB verification failed: %d / %d suites passed.', n_passed, n_total));
 end

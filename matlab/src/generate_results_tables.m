@@ -16,7 +16,7 @@ function generate_results_tables(ac, ref, long, lat, comp)
     if nargin < 4 || isempty(lat), lat = calculate_lateral_directional_derivatives(ac, ref); end
     if nargin < 5 || isempty(comp), comp = comparative_analysis_f22(ac, ref); end
 
-    table_dir = fullfile(fileparts(mfilename('fullpath')), '..', 'tables');
+    table_dir = fullfile(fileparts(mfilename('fullpath')), '..', 'results', 'tables');
     if ~exist(table_dir, 'dir')
         mkdir(table_dir);
     end

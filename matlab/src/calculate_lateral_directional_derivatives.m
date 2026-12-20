@@ -31,6 +31,7 @@ function lat = calculate_lateral_directional_derivatives(ac, ref, alpha0_rad)
     c_bar = ac.f35a.c_bar;
     m     = ac.f35a.m_ref;
     Ixx   = ac.f35a.Ixx;
+    Iyy   = ac.f35a.Iyy;
     Izz   = ac.f35a.Izz;
     Ixz   = ac.f35a.Ixz;
     rho   = ref.rho;
