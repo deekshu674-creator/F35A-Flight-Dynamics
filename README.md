@@ -6,6 +6,7 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](pyproject.toml)
 [![MATLAB R2022b+](https://img.shields.io/badge/MATLAB-R2022b%2B-0076A8.svg)](matlab/startup.m)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--6354--6872-A6CE39.svg)](https://orcid.org/0009-0009-6354-6872)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25559812.svg)](https://doi.org/10.5281/zenodo.25559812)
 
 An open-literature flight dynamics and control engineering suite comparing the **F-35A Lightning II** and **F-22A Raptor** configurations using strictly public Category A–C geometric, inertial, and propulsion estimates. Includes 14 MATLAB stability/control/trim/uncertainty functions and a Python state-space eigenmode, Polhamus vortex-suction, LQR + integral $n_z$ FBW, yaw-damper SAS, and nonlinear EHA actuator simulation package.
 
